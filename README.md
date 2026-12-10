@@ -1,3 +1,7 @@
+> **⚠️ DEPRECATED:** `synoptiko` is an archived prototype and is no longer maintained. For somatic variant, epitope, and vaccine reporting, use [varcode](https://github.com/openvax/varcode), [topiary](https://github.com/openvax/topiary), or [vaxrank](https://github.com/openvax/vaxrank).
+
+---
+
 [![Tests](https://github.com/openvax/synoptiko/actions/workflows/tests.yml/badge.svg)](https://github.com/openvax/synoptiko/actions/workflows/tests.yml)
 <a href="https://pypi.python.org/pypi/synoptiko/">
     <img src="https://img.shields.io/pypi/v/synoptiko.svg?maxAge=1000" alt="PyPI" />
